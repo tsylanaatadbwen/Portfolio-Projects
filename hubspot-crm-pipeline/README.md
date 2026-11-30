@@ -1,6 +1,9 @@
-# HubSpot CRM Pipeline & Deal Timeline
+<img width="1115" height="700" alt="supbaseDM" src="https://github.com/user-attachments/assets/7384ed3e-c478-4f2f-808a-e808b1c307a3" /># HubSpot CRM Pipeline & Deal Timeline
 <img width="1401" height="787" alt="hubspotCRMdashboard" src="https://github.com/user-attachments/assets/5e4a7544-70fd-496b-a2e1-d79fc680369e" />
 An automated data pipeline and Power BI dashboard that pulls live deal data from HubSpot CRM into a PostgreSQL database and tracks how long deals stay in each sales stage.
+<img width="1115" height="700" alt="supbaseDM" src="https://github.com/user-attachments/assets/4cf14e4f-6e47-49e6-ac45-831a653a78fa" />
+<img width="1762" height="580" alt="n8nworkflow" src="https://github.com/user-attachments/assets/80f60e3a-5a4a-4cdb-9b18-281af37ad4cd" />
+
 
 ## The Problem
 Standard CRM reports show total pipeline value, but they make it hard to see which active deals are stalling. Exporting CSV files by hand breaks down as soon as deals move stages, and open deals without a close date get left out of cycle-time calculations.

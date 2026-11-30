@@ -1,4 +1,4 @@
-# HubSpot CRM Pipeline & Deal Velocity Tracker
+# HubSpot CRM Pipeline & Deal Timeline
 
 An automated data pipeline and Power BI dashboard that pulls live deal data from HubSpot CRM into a PostgreSQL database and tracks how long deals stay in each sales stage.
 

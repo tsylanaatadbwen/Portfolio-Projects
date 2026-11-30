@@ -1,6 +1,5 @@
 # HubSpot CRM Pipeline & Deal Timeline
 <img width="1401" height="787" alt="hubspotCRMdashboard" src="https://github.com/user-attachments/assets/5e4a7544-70fd-496b-a2e1-d79fc680369e" />
-
 An automated data pipeline and Power BI dashboard that pulls live deal data from HubSpot CRM into a PostgreSQL database and tracks how long deals stay in each sales stage.
 
 ## The Problem
